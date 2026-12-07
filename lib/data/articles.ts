@@ -97,10 +97,10 @@ export const ARTICLES_DATA: Record<string, ArticleContent> = {
   },
   'bazi-personality-analysis': {
     slug: 'bazi-personality-analysis',
-    title: 'BaZi Personality Analysis: Your Astrological DNA',
-    metaTitle: 'BaZi Personality Analysis: Your Astrological DNA',
-    metaDesc: 'Discover how BaZi decodes your personality, psychological traits, strengths, and shadow qualities through the lens of Chinese astrology.',
-    h1: 'BaZi Personality Analysis',
+    title: 'BaZi Personality & Character Analysis: Your Astrological DNA',
+    metaTitle: 'BaZi Personality & Character Analysis: Your Astrological DNA',
+    metaDesc: 'BaZi character analysis explained: how your Day Master, Yin/Yang balance and Five Elements describe your personality, strengths and shadow traits in Chinese astrology.',
+    h1: 'BaZi Personality and Character Analysis',
     sections: [
       {
         heading: 'Inherent Personality vs. Environmental Shifts',
@@ -109,6 +109,14 @@ export const ARTICLES_DATA: Record<string, ArticleContent> = {
       {
         heading: 'The Role of Yin and Yang Polarities',
         content: 'Yang personalities are active, external, highly expressive, and direct. Yin personalities are internal, reflective, deeply strategic, diplomatic, and value comfort and security. Your ratio of Yin to Yang characters defines your core temperament.'
+      },
+      {
+        heading: 'How a BaZi Character Analysis Works',
+        content: 'A BaZi character analysis reads three layers of your Four Pillars chart. First the Day Master, the Heavenly Stem of your Day Pillar, which stands for you. Then the balance of the Five Elements across all eight characters, which shows whether your Day Master is strong or weak. Finally the Ten Gods, the relationships between the other characters and your Day Master, which describe how you express yourself, handle money, relate to authority and connect with people.'
+      },
+      {
+        heading: 'Character Traits of the Ten Day Masters',
+        content: 'Jia Wood (the tall tree): upright, principled, a natural leader. Yi Wood (the vine or flower): flexible, diplomatic, persistent. Bing Fire (the sun): generous, outgoing, warm. Ding Fire (the candle): thoughtful, perceptive, quietly caring. Wu Earth (the mountain): steady, reliable, protective. Ji Earth (fertile soil): nurturing, adaptable, practical. Geng Metal (raw ore or the axe): decisive, direct, loyal. Xin Metal (jewellery): refined, sensitive, detail-minded. Ren Water (the ocean): ambitious, free-spirited, resourceful. Gui Water (rain and mist): intuitive, gentle, imaginative. Use the Day Master calculator to find yours.'
       }
     ],
     relatedSlugs: ['bazi-reading', 'bazi-day-master-calculator', 'bazi-calculator'],

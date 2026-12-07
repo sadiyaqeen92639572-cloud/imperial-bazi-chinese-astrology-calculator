@@ -2,12 +2,12 @@ import React from 'react';
 import ArticleView from '@/components/ArticleView';
 
 export const metadata = {
-  title: 'BaZi Personality Analysis: Your Astrological DNA',
-  description: 'Discover how BaZi decodes your personality, psychological traits, strengths, and shadow qualities through the lens of Chinese astrology.',
+  title: 'BaZi Personality & Character Analysis: Your Astrological DNA',
+  description: 'BaZi character analysis explained: how your Day Master, Yin/Yang balance and Five Elements describe your personality, strengths and shadow traits in Chinese astrology.',
   alternates: { canonical: 'https://fourpillarscalculator.com/bazi-personality-analysis/' },
   openGraph: {
-    title: 'BaZi Personality Analysis: Your Astrological DNA',
-    description: 'Discover how BaZi decodes your personality, psychological traits, strengths, and shadow qualities through the lens of Chinese astrology.',
+    title: 'BaZi Personality & Character Analysis: Your Astrological DNA',
+    description: 'BaZi character analysis explained: how your Day Master, Yin/Yang balance and Five Elements describe your personality, strengths and shadow traits in Chinese astrology.',
     url: 'https://fourpillarscalculator.com/bazi-personality-analysis/',
     siteName: 'Imperial Bazi',
     type: 'website',
